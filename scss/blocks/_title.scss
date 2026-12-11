@@ -1,0 +1,88 @@
+// ----- Title-2 -------
+.title-2 {
+  font-size: 36px;
+  font-weight: 800;
+  color: $colorBlack;
+  line-height: 1.2;
+
+  @include tablet() {
+    font-size: 26px;
+  }
+
+  @include mobile() {
+    font-size: 26px;
+  }
+}
+
+.title-3 {
+  font-size: 24px;
+  line-height: 1;
+  font-weight: 800;
+
+  @include tablet() {
+    font-size: 18px;
+  }
+}
+
+.title-2--size-42 {
+  font-size: 42px;
+
+  @include tablet() {
+    font-size: 32px;
+  }
+
+  @include mobile() {
+    font-size: 24px;
+  }
+}
+
+.title-2--size-42-line-height-120 {
+  font-size: 42px;
+  line-height: 1.2;
+
+  @include tablet() {
+    font-size: 32px;
+  }
+
+  @include mobile() {
+    font-size: 24px;
+  }
+}
+
+//----title-2--size-42-white----------
+.title-2--size-42-white {
+  font-size: 42px;
+  color: $colorWhite;
+
+  @include tablet() {
+    font-size: 32px;
+  }
+
+  @include mobile() {
+    font-size: 24px;
+  }
+}
+
+// ----- Title-3--size-20 -------
+
+.title-3--size-20 {
+  font-size: 20px;
+  line-height: 1;
+
+  @include tablet() {
+    font-size: 18px;
+  }
+}
+
+.title-3--size-20-line-height-120 {
+  line-height: 1.2;
+}
+
+.title-3-size-22 {
+  font-size: 22px;
+  line-height: 1;
+
+  @include mobile() {
+    font-size: 18px;
+  }
+}

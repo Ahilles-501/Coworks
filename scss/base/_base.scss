@@ -1,0 +1,60 @@
+@import url("https://fonts.googleapis.com/css?family=Manrope:300,regular,700,800");
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Manrope", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+  background-color: bisque;
+}
+
+.visually-hidden {
+  display: none;
+}
+
+.container {
+  width: 1200px;
+  padding: 0 15px;
+  margin: 0 auto;
+
+  @include tablet() {
+    width: 768px;
+  }
+
+  @include mobile() {
+    width: 360px;
+  }
+
+  &--large {
+    max-width: 1510px;
+    width: 100%;
+
+    @include tablet() {
+      width: 100%;
+    }
+  }
+
+  &--mobile-fluid {
+    @include mobile() {
+      width: auto;
+    }
+  }
+}
+
+.none {
+  display: none !important;
+}
+
+.visible-desktop {
+  @include tablet() {
+    display: none;
+  }
+}
+
+.no-scroll {
+  overflow-y: hidden;
+}

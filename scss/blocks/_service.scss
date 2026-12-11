@@ -1,0 +1,34 @@
+.service {
+  &__icon {
+    width: 34px;
+    margin-bottom: 20px;
+
+    @include mobile() {
+      margin-bottom: 10px;
+    }
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+  }
+
+  &__title {
+    min-height: 38px;
+
+    @include tablet() {
+      min-height: 0;
+    }
+  }
+
+  p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: $textColor;
+  }
+
+  p:not(:last-child) {
+    margin-bottom: 10px;
+  }
+}

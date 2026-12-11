@@ -1,0 +1,74 @@
+.btn {
+  display: inline-block;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  height: 42px;
+  padding: 10px 20px;
+  border-radius: 80px;
+  transition: all 0.3s ease-in;
+  color: $colorWhite;
+}
+
+.btn--black {
+  font-size: 14px;
+  color: $colorWhite;
+  background-color: $colorBlack;
+
+  &:hover {
+    color: $accentColor;
+  }
+}
+
+.btn--modal {
+  background-color: $colorBlack;
+  width: 100%;
+
+  &:hover {
+    background-color: $textColor;
+  }
+}
+
+.btn--green {
+  background-color: $accentColor;
+
+  &:hover {
+    color: $accentColor;
+    background-color: $colorWhite;
+  }
+}
+.btn--transparent {
+  border: 1px solid $colorWhite;
+
+  &:hover {
+    color: $accentColor;
+    border: 1px solid $accentColor;
+  }
+}
+
+.btn--transparent-black {
+  color: #000;
+  border: 1px solid $colorBlack;
+
+  &:hover {
+    background-color: $colorBlack;
+    color: $colorWhite;
+  }
+}
+
+.btn--telegram {
+  background-color: $colorTelegram;
+
+  &:hover {
+    background-color: $hoverTelegram;
+  }
+}
+.btn--whats-app {
+  background-color: $colorWhatsApp;
+
+  &:hover {
+    background-color: $hoverWhatsApp;
+  }
+}
+.btn--transparent {
+}

@@ -1,0 +1,55 @@
+.accordion {
+  padding-top: 30px;
+  padding-bottom: 30px;
+  border-top: 1px solid #ececf1;
+  border-bottom: 1px solid #ececf1;
+
+  @include tablet() {
+    padding-top: 17px;
+    padding-bottom: 17px;
+  }
+
+  @include mobile() {
+    padding-top: 15px;
+    padding-bottom: 15px;
+  }
+
+  &__btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 30px;
+  }
+
+  &__icon {
+    @include mobile() {
+      width: 32px;
+      height: 32px;
+    }
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    row-gap: 0.7em;
+    padding-top: 30px;
+    display: none;
+
+    @include mobile() {
+      padding-top: 15px;
+      font-size: 14px;
+    }
+
+    p {
+      line-height: 1.5;
+    }
+  }
+  &__content--open {
+    display: flex;
+  }
+}
+
+.accordion + .accordion {
+  margin-top: -1px;
+}

@@ -1,0 +1,30 @@
+.services {
+  @include scrollTopMargin;
+
+  &__title {
+    margin-bottom: 40px;
+
+    @include mobile() {
+      margin-bottom: 20px;
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 30px;
+    row-gap: 40px;
+
+    @include mobile() {
+      gap: 20px;
+    }
+  }
+
+  &__list-item {
+    max-width: 270px;
+
+    @include tablet() {
+      max-width: 354px;
+    }
+  }
+}

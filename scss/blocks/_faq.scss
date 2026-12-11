@@ -1,0 +1,34 @@
+.faq {
+  &__wrapper {
+    display: flex;
+    justify-content: space-between;
+    column-gap: 30px;
+
+    @include tablet() {
+      flex-direction: column;
+      row-gap: 40px;
+    }
+
+    @include mobile() {
+      row-gap: 20px;
+    }
+  }
+
+  &__title {
+    flex: 1;
+    max-width: 470px;
+
+    @include tablet() {
+      width: auto;
+    }
+  }
+
+  &__accordion {
+    flex: 1;
+    max-width: 670px;
+
+    @include tablet() {
+      width: auto;
+    }
+  }
+}

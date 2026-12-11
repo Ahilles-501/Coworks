@@ -1,0 +1,43 @@
+.locations {
+  @include scrollTopMargin;
+
+  &__row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    column-gap: 30px;
+    margin-bottom: 40px;
+
+    @include mobile() {
+      margin-bottom: 20px;
+    }
+  }
+
+  &__title {
+    max-width: 430px;
+  }
+
+  &__controls {
+    display: flex;
+    align-items: center;
+    column-gap: 20px;
+
+    @include tablet() {
+      column-gap: 10px;
+    }
+
+    @include mobile() {
+      display: none;
+    }
+
+    &--mobile {
+      margin-top: 20px;
+      display: none;
+
+      @include mobile() {
+        display: flex;
+        column-gap: 10px;
+      }
+    }
+  }
+}

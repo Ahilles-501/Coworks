@@ -1,0 +1,13 @@
+.mobile-nav-list {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  gap: 30px;
+
+  li,
+  a {
+    color: #000;
+    font-size: 14px;
+  }
+}

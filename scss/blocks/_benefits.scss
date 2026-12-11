@@ -1,0 +1,49 @@
+.benefits {
+  &__row {
+    display: flex;
+    column-gap: 30px;
+  }
+
+  &__imaige {
+    flex: 1;
+
+    @include mobile() {
+      display: none;
+    }
+
+    img {
+      border-radius: 20px;
+    }
+  }
+
+  &__description {
+    flex: 1;
+    padding-right: 50px;
+  }
+
+  &__title {
+    font-size: 26px;
+    margin-bottom: 10px;
+  }
+
+  &__text {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+    color: $textColor;
+
+    p:not(:last-child) {
+      margin-bottom: 0.5em;
+    }
+
+    @include tablet() {
+      margin-bottom: 20px;
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px;
+  }
+}
