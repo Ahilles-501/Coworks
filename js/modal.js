@@ -59,7 +59,7 @@ modalBody.addEventListener('click', (e) => {
 
 // Закрытие мод. окна нажатием Escape на клавиатуре:
 document.addEventListener('keydown', (e) => {
-	if (e.keyCode == 27) {
+	if (e.key == 'Escape') {
 		// Удаляю класс modal--open для закрытия мод. окна:
 		modal.classList.remove('modal--open');
 		// Удаляю класс no-scroll для того что- бы страница скролилась:
