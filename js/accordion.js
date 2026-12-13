@@ -21,13 +21,13 @@ accordion.forEach((item) => {
 			if (isOpend == true) {
 				// Меняю шконку плюс+ на минус-:
 				img.src = "./img/icons/btn-minus.svg";
-
+				// Добавляю блоку с контентом нужную высоту:
 				content.style.maxHeight = content.scrollHeight + 'px';
 
 			} else {
 				// Меняю шконку минус- на плюс+:
 				img.src = "./img/icons/btn-plus.svg";
-
+				// Убираю высоту до 0-нуля:
 				content.style.maxHeight = '0px';
 
 			}
